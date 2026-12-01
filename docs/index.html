@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Silver &amp; Black CSS 2.1 CMS</title>
+  <style type="text/css">
+    /* =========================================================
+       CSS 2.1 CONTENT LAYER (Edit all site copy directly here)
+       ========================================================= */
+    #site-title:before {
+      content: "SILVER & BLACK DISPATCH";
+    }
+
+    #site-tagline:before {
+      content: "Commitment to Excellence — Powered Strictly by CSS 2.1 Generated Content";
+    }
+
+    #nav-roster:before   { content: "Roster"; }
+    #nav-schedule:before { content: "Schedule"; }
+    #nav-history:before  { content: "History"; }
+
+    #post-1 .date:before {
+      content: "DECEMBER 1, 2026";
+    }
+
+    #post-1 h2:before {
+      content: "Just Win, Baby: CSS 2.1 as a CMS";
+    }
+
+    #post-1 p:before {
+      content: "Every headline, timestamp, and paragraph on this page is stored inside CSS 2.1 :before content strings rather than HTML text nodes.\A\A By separating content strings at the top of the stylesheet from the presentation rules below, updating one file refreshes the entire site.";
+    }
+
+    #post-2 .date:before {
+      content: "NOVEMBER 24, 2026";
+    }
+
+    #post-2 h2:before {
+      content: "Percentage Widths & Inline-Block Centering";
+    }
+
+    #post-2 p:before {
+      content: "Instead of using margin: 0 auto, the outer body applies text-align: center while the main single-column wrapper uses display: inline-block, width: 88%, and max-width: 720px with text-align: left restored inside.";
+    }
+
+    #footer-note:before {
+      content: "Silver & Black Edition — Built with HTML5 + CSS 2.1 Generated Content.";
+    }
+
+    /* =========================================================
+       CSS 2.1 PRESENTATION LAYER (Silver & Black Theme)
+       ========================================================= */
+    body {
+      margin: 0;
+      padding: 4% 0;
+      background-color: #000000;
+      color: #D4D8DA;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      text-align: center; /* Centers the inline-block wrapper */
+    }
+
+    #wrapper {
+      display: inline-block;
+      width: 88%;
+      max-width: 720px;
+      text-align: left;
+      background-color: #111111;
+      border: 2px solid #A5ACAF;
+      padding: 4% 5%;
+    }
+
+    #header {
+      border-bottom: 3px solid #A5ACAF;
+      padding-bottom: 4%;
+      margin-bottom: 5%;
+    }
+
+    h1 {
+      margin: 0 0 2% 0;
+      font-size: 28px;
+      line-height: 1.2;
+      letter-spacing: 1px;
+      color: #FFFFFF;
+    }
+
+    #site-tagline {
+      margin: 0 0 4% 0;
+      font-size: 14px;
+      color: #A5ACAF;
+    }
+
+    #nav {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid #333333;
+      padding-top: 3%;
+    }
+
+    #nav li {
+      display: inline-block;
+      margin-right: 5%;
+    }
+
+    #nav a {
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 2px;
+    }
+
+    #nav a:hover {
+      color: #A5ACAF;
+      border-bottom: 2px solid #A5ACAF;
+    }
+
+    .entry {
+      margin-bottom: 5%;
+      padding-bottom: 5%;
+      border-bottom: 1px solid #333333;
+    }
+
+    .date {
+      display: block;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      color: #A5ACAF;
+      margin-bottom: 1%;
+    }
+
+    h2 {
+      margin: 0 0 2.5% 0;
+      font-size: 21px;
+      color: #FFFFFF;
+    }
+
+    .entry p {
+      margin: 0;
+      color: #D4D8DA;
+      white-space: pre-line;
+    }
+
+    #footer {
+      font-size: 12px;
+      color: #A5ACAF;
+      padding-top: 1%;
+    }
+
+    #footer p {
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="wrapper">
+    <div id="header">
+      <h1 id="site-title"></h1>
+      <p id="site-tagline"></p>
+      <ul id="nav">
+        <li><a id="nav-roster" href="#roster"></a></li>
+        <li><a id="nav-schedule" href="#schedule"></a></li>
+        <li><a id="nav-history" href="#history"></a></li>
+      </ul>
+    </div>
+
+    <div id="content">
+      <div class="entry" id="post-1">
+        <span class="date"></span>
+        <h2></h2>
+        <p></p>
+      </div>
+
+      <div class="entry" id="post-2">
+        <span class="date"></span>
+        <h2></h2>
+        <p></p>
+      </div>
+    </div>
+
+    <div id="footer">
+      <p id="footer-note"></p>
+    </div>
+  </div>
+
+</body>
+</html>
